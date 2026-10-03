@@ -12,4 +12,4 @@ The user has the ability to upload a preexisting .csv file or by creating a list
 
 For the future, we would like to create GUI to make the product more user-friendly, likely using the tool JavaFX. Additionally, we would like to make BSTs based on all different variable types in order to have a more concise experience. Lastly, we would like to be able to be able to overwrite .csv files and export them. 
 
-(Worked on by Sophia LaSala & Lois Robert) 
+(Worked on by Sophia LaSala & Loic Robert) 
