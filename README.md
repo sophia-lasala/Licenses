@@ -1,4 +1,4 @@
-# Movie Licenses Database
+# Streaming License Database
 
 A database designed for streaming companies in order to keep track of which streaming licenses they have. 
 
